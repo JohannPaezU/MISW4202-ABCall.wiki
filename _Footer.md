@@ -1,0 +1,2 @@
+Copyright © 2024, MISW4202 - Arquitecturas ágiles de software - Wiki<br>
+[@mpadillae](https://www.github.com/mpadillae) | [@JohannPaezU](https://www.github.com/JohannPaezU) | [@jessicadpaezj](https://github.com/jessicadpaezj) | [@devlucasblandon](https://github.com/devlucasblandon) 
